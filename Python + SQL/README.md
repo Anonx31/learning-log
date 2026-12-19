@@ -18,9 +18,10 @@ Daily practice as I build skills in Python, SQL and data, working toward IT, Dat
 | [Day 12](day12) | Finishing the Log Analyzer |
 | [Day 13](day13) | SQL practice on HackerRank (SELECT problems, 1-star badge) |
 | [Day 14](day14) | Excel basics: formulas and pivot tables |
+| [Day 15](day15) | pandas basics + data dashboard dataset |
 
 ## Projects
-- [Log Analyzer](https://github.com/Anonx31/python-projects/tree/master/Log_Analyzer): Python and SQL tool for detecting suspicious logins (in progress)
+- [Log Analyzer](https://github.com/Anonx31/python-projects/tree/master/Log%20Analyzer): Python and SQL tool for detecting suspicious logins
 
 ## Tools
 Python, SQL (SQLite), Git, GitHub

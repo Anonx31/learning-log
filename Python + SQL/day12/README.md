@@ -18,4 +18,4 @@
 - How to keep generated files and databases out of the repo with `.gitignore`.
 
 ## Project
-Log Analyzer: github.com/anonx31/log-analyzer
+Log Analyzer: https://github.com/Anonx31/python-projects/tree/master/Log%20Analyzer
